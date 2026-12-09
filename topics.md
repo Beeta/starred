@@ -117,6 +117,7 @@
 - [ruby](#ruby)
 - [rust](#rust)
 - [scala](#scala)
+- [science](#science)
 - [scikit-learn](#scikit-learn)
 - [self-hosted](#self-hosted)
 - [shell](#shell)
@@ -877,6 +878,10 @@
 - [spark-jobserver/spark-jobserver](https://github.com/spark-jobserver/spark-jobserver) - REST job server for Apache Spark
 - [Angel-ML/angel](https://github.com/Angel-ML/angel) - A Flexible and Powerful Parameter Server for large-scale machine learning
 - [jacksu/utils4s](https://github.com/jacksu/utils4s) - scala、spark使用过程中，各种测试用例以及相关资料整理
+
+## science 
+
+- [mahmoud/awesome-python-applications](https://github.com/mahmoud/awesome-python-applications) - 💿 Free software that works great, and also happens to be open-source Python.
 
 ## scikit-learn 
 
